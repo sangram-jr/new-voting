@@ -12,7 +12,7 @@ export const AuthProvider = ({ children }) => {
   const [isLoading,setIsLoading]=useState(true);
   const authorizationToken=`Bearer ${token}`;
   //for API
-  const API='http://localhost:5001';
+  const API='https://new-voting-backend.onrender.com';
 
 
     //function to stored the token in local storage
