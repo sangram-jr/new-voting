@@ -13,7 +13,7 @@ const cors=require("cors");
 
 //handle cors 
 const corsOptions={
-    origin:"http://localhost:5174",
+    origin:"https://new-voting-frontend.onrender.com",
     method:"GET,POST,PUT,DELETE,PATCH,HEAD",
     credentials:true,
 };
